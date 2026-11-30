@@ -1,29 +1,20 @@
-h2 + p {
+p::first-line {
   color: green;
 }
-h2 ~ p {
+p::first-letter {
+  font-size: 200%;
+  text-transform: uppercase;
   color: red;
 }
-h1:hover {
-  color: crimson;
-}
-input:disabled {
-  background-color: azure;
-}
 
-li:first-of-type {
-  border: 1px solid pink;
-}
-/* every 2nd  */
-li:nth-of-type(2n) {
-  border: 1px solid blue;
-}
-/* if clicked  */
-button:active {
-  background-color: aquamarine;
-}
+/* input::placeholder
+{
+  font-weight: bold;
+  opacity: 0.5;
+  color: red;
+} */
 
-/* select every thing inside the body is not (inside here) */
-body :not(h1, h2, h3, h4) {
-  border: 1px solid purple;
+p::selection {
+  color: silver;
+  background-color: gold;
 }
